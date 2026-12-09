@@ -61,7 +61,7 @@ details{margin-top:8px}summary{color:var(--link);cursor:pointer;font-size:14px;w
 <section id="education" aria-labelledby="education-heading">
         <h2 id="education-heading">Education</h2>
         <div class="entry"><div><h3>Rice University</h3><p>Master of Electrical and Computer Engineering</p><p>ECE Future Star Scholarship</p></div><span class="date">Aug 2024 – Dec 2025</span></div>
-        <div class="entry"><div><h3>Fudan University</h3><p>Bachelor of Engineering in Electronic Information Science and Technology</p><p>First-Class Scholarship</p></div><span class="date">Sep 2020 – Jun 2024</span></div>
+        <div class="entry"><div><h3>Fudan University</h3><p>Bachelor of Engineering in Electronic Information Science and Technology</p><p>KLA-Tencor Scholarship, First Prize</p></div><span class="date">Sep 2020 – Jun 2024</span></div>
       </section>
 <section id="publications" aria-labelledby="publications-heading"><h2 id="publications-heading">Publications &amp; Manuscripts</h2><article>
           <h3><a href="https://drive.google.com/file/d/1tbyYE8iwHXC4PHUPn381fXhdvpSFo4YR/view?usp=drivesdk">DuoGate: Action and Context Control for Reliable Language Agents</a></h3>
@@ -86,15 +86,23 @@ details{margin-top:8px}summary{color:var(--link);cursor:pointer;font-size:14px;w
           <h3>DuoGate: Reliable Language Agents</h3>
           <span class="status">Advisor: <a href="https://pengtaoxie.github.io/">Prof. Pengtao Xie</a>, UC San Diego</span>
           <p>Developed a framework that pairs action verification with selective context adaptation for LLM agents, and designed a selective learning pipeline that determines when to learn from execution feedback and which guidance to retain.</p>
-          <p class="result">On AppWorld with MiniMax M3, raised task completion from 79.8% to 86.3% and reduced recorded token usage by 65% relative to ACE.</p>
+          <p class="result">On AppWorld, τ²-Bench, and Terminal-Bench 2.0, improved task completion by up to 8.5 percentage points and reduced recorded token usage by up to 65% relative to ACE.</p>
         </article>
         <article>
           <p class="project-meta">Post-training data &amp; evaluation · Sep 2026 – Present</p>
           <h3>Workplace Task Generation for Language-Agent Post-Training</h3>
           <span class="status">Advisor: <a href="https://pengtaoxie.github.io/">Prof. Pengtao Xie</a>, UC San Diego</span>
           <p>Reproduced and extended WorkGenesis to generate executable workplace tasks from O*NET occupations.</p>
+          <p class="result">Used these tasks in our team’s supervised fine-tuning (SFT) of Qwen3.8-27B, raising its GDPval Elo by about 120 with Artificial Analysis’s Stirrup harness, on par with GPT-6 Astra (max).</p>
           <p>On Terminal-Bench-Science, created a pipeline that traces each failure to the agent, task, verifier, or environment; it agreed with all 16 human-audit labels on a held-out set.</p>
           <p class="result">Hardened 20 saturated tasks, widening the teacher–student pass-rate gap from about zero to 32 points, then turned the method into a family-based generator that released 380 tasks.</p>
+        </article>
+        <article>
+          <p class="project-meta">Agent systems &amp; efficiency · Jul 2026 – Oct 2026</p>
+          <h3>Shared Exploration for Token-Efficient Coding Agents</h3>
+          <span class="status">Advisor: <a href="https://ning0luo.github.io/index.html">Prof. Ning Luo</a>, UIUC</span>
+          <p>Proposed letting related coding tasks share one persistent exploration agent, so code context retrieved for one task is reused by the others.</p>
+          <p>Grouped tasks by TF-IDF similarity and built a CodeProjectEval harness that scores against official tests and counts tokens per request.</p>
         </article>
         <article>
           <p class="project-meta">Machine learning for health · Jun 2026 – Present</p>
@@ -118,13 +126,6 @@ details{margin-top:8px}summary{color:var(--link);cursor:pointer;font-size:14px;w
           <span class="status">Advisor: <a href="https://pengtaoxie.github.io/">Prof. Pengtao Xie</a>, UC San Diego</span>
           <p>Built a tool that finds public posts relevant to AIBuildAI research and drafts replies suited to each platform for human review. Of 91 candidate posts on four platforms, it kept 40 drafts and skipped the rest after relevance and quality checks.</p>
         </article>
-        <article>
-          <p class="project-meta">Agent systems &amp; efficiency · Jul 2026 – Oct 2026</p>
-          <h3>Shared Exploration for Token-Efficient Coding Agents</h3>
-          <span class="status">Advisor: <a href="https://ning0luo.github.io/index.html">Prof. Ning Luo</a>, UIUC</span>
-          <p>Proposed letting related coding tasks share one persistent exploration agent, so code context retrieved for one task is reused by the others.</p>
-          <p>Grouped tasks by TF-IDF similarity and built a CodeProjectEval harness that scores against official tests and counts tokens per request.</p>
-        </article>
       </section>
 <section id="teaching" aria-labelledby="teaching-heading">
         <h2 id="teaching-heading">Teaching</h2>
@@ -139,7 +140,7 @@ details{margin-top:8px}summary{color:var(--link);cursor:pointer;font-size:14px;w
         <h2 id="reports-heading">Selected Project Reports</h2>
         <div class="entry"><div><h3><a href="https://drive.google.com/file/d/1fMBoieCFO_TqI4MQ5ARAcic-Y8a6Ezns/view?usp=drivesdk">E-commerce GenAI Assistant I</a></h3><h3><a href="https://drive.google.com/file/d/1tUGpEE_Ypgbyd4IRoOdI90NOcE9lkfG3/view?usp=drivesdk">E-commerce GenAI Assistant II</a></h3><p>ELEC 594 Capstone Project · Rice University</p></div></div>
       </section></main>
-<footer class="footer"><span>© 2026 Mingshi Chen</span><span>Updated November 2026</span></footer>
+<footer class="footer"><span>© 2026 Mingshi Chen</span><span>Updated December 2026</span></footer>
 </div>
 <dialog class="figure-dialog" id="duogate-figure-viewer" aria-label="DuoGate Figure 3: execution order and conditional learning">
   <button type="button" class="figure-dialog-close" autofocus>Close</button>
